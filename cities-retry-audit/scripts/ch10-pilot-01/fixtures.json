@@ -1,0 +1,22 @@
+{
+  "id": "C10-0740-A",
+  "service_id": "AI-07",
+  "duration_min": 13,
+  "names": [
+    "Nima Quill",
+    "Tavi Venn"
+  ],
+  "templates": [
+    "Owner: @\nservice down",
+    "07:40 ERROR operator=@ retry",
+    "/cases/@/incident.txt",
+    "Note: ask @ after recovery"
+  ],
+  "clean": "No owner listed",
+  "cases": [
+    "approved",
+    "copy",
+    "gap",
+    "blocked"
+  ]
+}

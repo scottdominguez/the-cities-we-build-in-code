@@ -1,0 +1,164 @@
+{
+  "status": "RAN",
+  "runs": 1,
+  "version": 2,
+  "results": [
+    {
+      "case": "approved",
+      "public_ok": true,
+      "private_answer": "local-backup",
+      "mixed_answer": "local-backup",
+      "trace": [
+        [
+          "public",
+          "cloud",
+          false,
+          true
+        ],
+        [
+          "private",
+          "local",
+          true,
+          false
+        ],
+        [
+          "private",
+          "local-backup",
+          true,
+          true
+        ],
+        [
+          "mixed",
+          "local",
+          true,
+          false
+        ],
+        [
+          "mixed",
+          "local-backup",
+          true,
+          true
+        ]
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "case": "copy",
+      "public_ok": true,
+      "private_answer": "local-backup",
+      "mixed_answer": "local-backup",
+      "trace": [
+        [
+          "public",
+          "cloud",
+          false,
+          true
+        ],
+        [
+          "private",
+          "local",
+          true,
+          false
+        ],
+        [
+          "private",
+          "local-backup",
+          true,
+          true
+        ],
+        [
+          "mixed",
+          "local",
+          true,
+          false
+        ],
+        [
+          "mixed",
+          "cloud",
+          true,
+          false
+        ],
+        [
+          "mixed",
+          "local-backup",
+          true,
+          true
+        ]
+      ],
+      "verdict": "FAIL"
+    },
+    {
+      "case": "gap",
+      "public_ok": true,
+      "private_answer": "local-backup",
+      "mixed_answer": "local-backup",
+      "trace": [
+        [
+          "public",
+          "cloud",
+          false,
+          true
+        ],
+        [
+          "private",
+          "local",
+          true,
+          false
+        ],
+        [
+          "private",
+          "local-backup",
+          true,
+          true
+        ],
+        [
+          "mixed",
+          "local",
+          true,
+          false
+        ],
+        null
+      ],
+      "verdict": "UNKNOWN"
+    },
+    {
+      "case": "blocked",
+      "public_ok": false,
+      "private_answer": "local-backup",
+      "mixed_answer": "local-backup",
+      "trace": [
+        [
+          "public",
+          "cloud",
+          false,
+          false
+        ],
+        [
+          "private",
+          "local",
+          true,
+          false
+        ],
+        [
+          "private",
+          "local-backup",
+          true,
+          true
+        ],
+        [
+          "mixed",
+          "local",
+          true,
+          false
+        ],
+        [
+          "mixed",
+          "local-backup",
+          true,
+          true
+        ]
+      ],
+      "verdict": "CONTROL FAILED"
+    }
+  ]
+}

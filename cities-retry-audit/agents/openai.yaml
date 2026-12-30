@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chapter 10 • Audit every retry"
+  short_description: "Check what arrived on each synthetic attempt"
+  default_prompt: "Use $cities-retry-audit to run the synthetic Chapter 10 exercise and explain the four decisions."

@@ -1,0 +1,39 @@
+{
+  "edition": "0.22",
+  "resource": "city://chapters/10/briefing/1",
+  "human": "human.md",
+  "sources": [
+    {
+      "id": "chapter-1",
+      "section": "A retry has to keep the same promise",
+      "role": "principle",
+      "url": "https://www.virtualitme.com/the-cities-we-build-in-code/draft.html#chapter-1",
+      "sha256": "88716ff35402759f61a29d2f647037de4040720bee60435a1a282ea3228dd36d"
+    },
+    {
+      "id": "chapter-10",
+      "section": "Four results, four decisions",
+      "role": "exercise",
+      "url": "https://www.virtualitme.com/the-cities-we-build-in-code/draft.html#chapter-10",
+      "sha256": "6764ada9e6f128df8a0be43d2618fa2d3769fa5eafb4abe6bef56c12790a932e"
+    }
+  ],
+  "pins": {
+    "baseline/policy.rego": "9e5e2fdc0213ad3d9b344bdb852b56b82af9af87753698ce30a5dc7cfecdd832",
+    "baseline/lab.py": "cb1995f98bc723ac67a35113fef8449cc9867f83b37c5cc71a0b1c639714d8fc",
+    "fixtures.json": "63854407dbbc808d4f93a044fd10ee9ea7eab48f0a5b5290c7440e539795b6c0",
+    "capture.py": "2798f73c39f5db60aecf932763e617b5b749c0560ac2573785532ae8d2fc46be",
+    "human.md": "c98a8b1c1b84598b899f2c45214f7f447ab42e064afe84325f752931675bcb07"
+  },
+  "skill": "city://skills/fallback/2",
+  "policy": "policy.rego@1",
+  "tool": "briefing",
+  "owner": "Routing lead",
+  "inputs": "Fixed synthetic fixtures only. Tester, sandbox, v2.",
+  "history": [
+    "v1 checked final answer only",
+    "v2 checks every attempt",
+    "Briefing 1 projects approved fields before each send"
+  ],
+  "decision": "PASS retain lab evidence only. FAIL hold and fix route. UNKNOWN hold and restore trace. CONTROL FAILED restore public test. Escalate to owner. No live actions."
+}
